@@ -5,3 +5,20 @@
 - start - приветствие бота
 - help - помощник
 - отправить фото - классификация птиц по картинке
+
+
+### Библиотеки
+```
+pip install tf_keras
+```
+```
+pip install numpy
+```
+
+```
+pip install Pillow
+```
+
+```
+pip install pyTelegramBotAPI
+```
